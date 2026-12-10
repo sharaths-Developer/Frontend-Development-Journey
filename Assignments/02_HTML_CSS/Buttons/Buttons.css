@@ -1,0 +1,8 @@
+button{ 
+  background-color: rgb(204 , 0  , 0);
+  border: none;
+  border-radius: 2px;
+  color: white;
+  height: 35px;
+  width: 105px;
+}
